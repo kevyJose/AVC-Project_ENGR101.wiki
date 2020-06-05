@@ -20,14 +20,14 @@ Core Code Tasks:
 * When robot loses sight of the white line...reverse...find the course again
 *Possible Functions to be called per frame capture:  
   *Test if white line is present in the frame.  
-    *Calculate the location of white pixels of the line  
-    *Has a buffer for white line color if not exactly white (255,255,255).  
+    >Calculate the location of white pixels of the line  
+    >Has a buffer for white line color if not exactly white (255,255,255).  
   *Test if the white line is in the middle of the frame.  
-    *Calculate for the white line being in the middle of the frame.  
+    >Calculate for the white line being in the middle of the frame.  
   *Change the direction of robot (move a little left or right) if not in the middle of the frame.  
-    *Adjust the speed of motors respectively.  
+    >Adjust the speed of motors respectively.  
   *Reverse the robot if the line is not present until line is found again.  
-    *Adjust the speed in a negative direction.  
+    >Adjust the speed in a negative direction.  
   
                      //just add more or edit my functions if there are mistakes or some missing! :)
 

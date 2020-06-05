@@ -15,19 +15,19 @@ Week 2
 
 Core Code Tasks:
 * Scanning for white pixels
-* Make sure the robot stays on the course of the white line, by maintaining the white line in centre of camera frame
+* Make sure the robot stays on the course of the white line, by maintaining the white line in center of camera frame
 * Function for changing direction in order to maintain white line in middle
 * When robot loses sight of the white line...reverse...find the course again
-*Possible Functions to be called per frame capture:
-  *Test if white line is present in the frame.
-    *Calculate the location of white pixels of the line
-    *Has a buffer for white line color if not exactly white (255,255,255).
-  *Test if the white line is in the middle of the frame.
-    *Calculate for the white line being in the middle of the frame.
-  *Change the direction of robot (move a little left or right) if not in the middle of the frame.
-    *Adjust the speed of motors respectively.
-  *Reverse the robot if the line is not present until line is found again.
-    *Adjust the speed in a negative direction.
+*Possible Functions to be called per frame capture:  
+  *Test if white line is present in the frame.  
+    *Calculate the location of white pixels of the line  
+    *Has a buffer for white line color if not exactly white (255,255,255).  
+  *Test if the white line is in the middle of the frame.  
+    *Calculate for the white line being in the middle of the frame.  
+  *Change the direction of robot (move a little left or right) if not in the middle of the frame.  
+    *Adjust the speed of motors respectively.  
+  *Reverse the robot if the line is not present until line is found again.  
+    *Adjust the speed in a negative direction.  
   
                      //just add more or edit my functions if there are mistakes or some missing! :)
 

@@ -1,6 +1,6 @@
 # Welcome to the AVC-Project_ENGR101 wiki!
 
-**9/06 Kevin UPDATE: Begun developing the white pixel detector
+**9/06 Kevin UPDATE: Begun developing the white pixel detector<br />
 <br />Facing some issues currently:
 * The takepicture() function is not taking a picture of what we're expecting it to take...
 * This is causing problems with the robot's movements and white pixel detection

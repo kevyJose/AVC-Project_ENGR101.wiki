@@ -1,5 +1,7 @@
 # Welcome to the AVC-Project_ENGR101 wiki!
 
+**_JUST KEEP THE TEAM UPDATED WITH WHAT'S HAPPENING (QUESITONS/ISSUES/DOUBTS/PROGRESS)_**
+
 **9/06 Kevin UPDATE: Begun developing the white pixel detector** <br />
 <br />Facing some issues currently:
 * The takepicture() function is not taking a picture of what we're expecting it to take...

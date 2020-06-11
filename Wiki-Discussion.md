@@ -15,6 +15,8 @@ Completion Code Tasks:
 * Similar to the CORE
 * more functionality
 * make a function to allow 90-deg turns
-* FIND OUT WHETHER WE ARE MAKING IT TO FIT THIS PARTICULAR COURSE (OR MORE ROBUST)
-**11/06/2020 -struwichri : Added the basic core code you asked for.**
+* FIND OUT WHETHER WE ARE MAKING IT TO FIT THIS PARTICULAR COURSE (OR MORE ROBUST) <br />
+
+**11/06/2020 -struwichri : Added the basic core code you asked for.** <br />
+
 Just did this purely to test if my middle white line function is working, i recommend we improve on it. The basic core works and reaches the flag but i have tested it an in some cases it does not reach the flag mainly on corners, we should therefore add functions that handle turning even if it is just core would be nice for it to turn right and left on the white line and not skip over the corner. 

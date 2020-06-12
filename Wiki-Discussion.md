@@ -9,11 +9,7 @@
 * Robot randomly reverses when it shouldn't
 * Arthur is having a look at the code..will get back to us
 ---------------------------------------------------------------------------------------------------------------------
-Completion Code Tasks:
-* Similar to the CORE
-* more functionality
-* make a function to allow 90-deg turns
-* FIND OUT WHETHER WE ARE MAKING IT TO FIT THIS PARTICULAR COURSE (OR MORE ROBUST) <br />
+
 
 **11/06/2020 -struwichri : Added the basic core code you asked for.** <br />
 

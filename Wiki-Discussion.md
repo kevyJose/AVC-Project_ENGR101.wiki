@@ -23,4 +23,4 @@ Just did this purely to test if my middle white line function is working, i reco
 
 **12/06/2020 -Lee : Added the ability for the robot to turn around when it hits a dead end.** <br />
 
-I added the code so that the robot turns around when it hits a dead end. It is not perfect and could be improved but it is something to work off of. I tested it on the first intersection of the completion and it works for that.
+I added the code so that the robot turns around when it hits a dead end. It is not perfect and could be improved but it is something to work off of. I tested it on the first intersection of the completion and it works for that. The code that I added it to was the code from the struwichri-patch-1 branch.

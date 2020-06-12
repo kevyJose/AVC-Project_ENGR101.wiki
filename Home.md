@@ -7,4 +7,4 @@ Completion Code Tasks:
 * FIND OUT WHETHER WE ARE MAKING IT TO FIT THIS PARTICULAR COURSE (OR MORE ROBUST) <br />
 
 Challenge Code Tasks:
-....
+* USer Interface - 2 possible routes: Core/Comp or Challenge (challenge has no white line)

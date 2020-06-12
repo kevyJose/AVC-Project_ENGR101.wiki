@@ -8,7 +8,6 @@
 * This is causing problems with the robot's movements and white pixel detection
 * Robot randomly reverses when it shouldn't
 * Arthur is having a look at the code..will get back to us
----------------------------------------------------------------------------------------------------------------------
 
 
 **11/06/2020 -struwichri : Added the basic core code you asked for.** <br />

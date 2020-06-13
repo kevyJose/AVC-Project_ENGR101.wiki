@@ -13,4 +13,4 @@ Challenge Code Tasks:
 * Although it's following one wall...keep robot at centre of corridor
 * Being aware that corridor changes width at certain point - maintain robot at centre of corridor (or at least away from the walls)
 
-//FEEL FREE TO ADD/UPDATE THE LIST OF TASKS ABOVE
+**(FEEL FREE TO ADD/UPDATE THE LIST OF TASKS ABOVE)

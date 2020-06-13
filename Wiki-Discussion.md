@@ -23,3 +23,6 @@ I added the code so that the robot turns around when it hits a dead end. It is n
 -The management of the stopping of the program is a bit messy with the run flaf - might change back to while(1) rather than true, was just an easy way to check if my flag would work - could easily be replaced by a break command instead if that is desirable.  
 -Numbers and method still need some tinkering to get it into a solid state - but this is a base that works at least.  
 
+**13/06 -Kevin: ISSUES were found and FIXED. So basically...when Daniel released his patch of code on Friday, I ran it and tested it on my system but unfortunately the program wasn't working as expected for me. ISSUE: the robot wouldn't follow or pay attention to white line...it just kept moving in the same direction All other members were able to run it fine but mine was causing issues. We tried troubleshooting with various methods and nothing really worked. The next day (Saturday), I did a re-installation of Geany and MingW and tried testing the program again. It finally worked! So...it looks like I must've had some incompatible version of mingw or SFML.
+
+**13/06 -Kevin: CHALLENGE planning and discussion. Everyone is ready so we spend Saturday evening planning for CHALLENGE code. ALSO...begin a little bit of development... 

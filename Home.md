@@ -8,7 +8,9 @@ Completion Code Tasks:
 * FIND OUT WHETHER WE ARE MAKING IT TO FIT THIS PARTICULAR COURSE (OR MORE ROBUST) <br />
 
 Challenge Code Tasks:
-* USer Interface - 2 possible routes: Core/Comp or Challenge (challenge has no white line)
+* User Interface - 2 possible routes: Core/Comp or Challenge (challenge has no white line)
 * Guiding robot through corridor - follow the left-side wall to guide robot to the finish
 * Although it's following one wall...keep robot at centre of corridor
 * Being aware that corridor changes width at certain point - maintain robot at centre of corridor (or at least away from the walls)
+
+//FEEL FREE TO ADD/UPDATE THE LIST OF TASKS ABOVE

@@ -28,3 +28,10 @@ So basically...when Daniel released his patch of code on Friday, I ran it and te
 
 **13/06 -Kevin: CHALLENGE planning and discussion.** <br />
 Everyone is ready so we spend Saturday evening planning for CHALLENGE code. ALSO...begin a little bit of development... 
+
+**14/06 -Kevin: FURTHER planning for Challenge**<br />
+My plan is...we could split the tasks and then work in pairs, so...<br />
+- Christian and I will do the user interface / following red wall 
+- Daniel and Lee will do keeping robot at centre / refinement / testing
+
+

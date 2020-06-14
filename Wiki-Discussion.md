@@ -40,3 +40,33 @@ My plan is...we could split the tasks and then work in pairs, so...
 - If the column has white pixels it would know it can turn left, but will also see if it can go forward, thus deciding to go left or forward. 
 - It is recommended forcing it to stay forward in such a circumstance so that the robot always turns right and eventually reach the end of the maze.
 - Will bring this up in the next meeting so we can add this to the code, even though the maze will remain the same it would be nice to have rigid fail-safe program. 
+
+**15/06 -Lee: Write up on testing I did for the robot on core and completion maps** <br />
+I tested three different things.
+1) Speed of the robot
+2) How far away the check for the white line is from the robot
+3) The speed of the robot turning around when it hits a dead end
+
+Turning speed
+For this I decided to increase the speed that the robot would turn around at when it hits a dead end to see what would happen. With the original value which was (400/3) the robot would stop in place and turn around without actually moving. When I increased the 400 value it did turn around faster but it also didn’t stay in place. This is not the biggest problem but having the robot veare off the course while it is trying to turn is not ideal. The highest value I tried that still allowed the robot to complete the course was 600/3. The thing about this is that it is not that much faster and it is not worth the increased risk that comes with the robot vering of the course. Another thing to mention is that if I changed the speed that the robot drove at and made it faster then the robot would veare of the track when it hit a dead end. It’s not too bad but is something that we should look at if we want to change the speed the bot runs at.
+
+Main points.
+-Increasing speed of turning means the robot veers of track a bit before seeing the line again.
+-The slight increase in speed is not really worth the  increased risk that comes with the robot veering of the course
+-Increasing speed the robot drove at also made the robot veer of the line a little but not as badly as when the turning speed was increased.
+
+Speed
+For both the core and challenge maps the robot was not able to complete the maze when I increased the speed to 40. It would at certain corners lose the line and end up going back the wrong way up the line. 30 did work but it is not that much faster than 20 which is what the speed was originally. All this was tested with the detection distance set to 90.
+
+Points
+-Max speed I tried that worked was 30
+
+Detection distance
+The code was originally at 90. I tried lowering it and it made it so that the robot did not follow the line as closely as it did when it was at 90. I then tried increasing it to 100 but that did not work like I expected. The robot was driving like it was set to a much lower detection distance. So I tested the distance at 99 and it stuck to the line very closely.
+
+Points
+-Increasing the number brings the point at which the robot detects the line closer and means that the robot sticks to the line closer up to a max of 99.
+
+Speed and Detection distance
+-These two variables are very closely linked because if you increase the speed then the point of detection needs to be further from the robot for it to still work and vise versa the slower the robot goes the closer the point of detection can be.
+-I think at the moment the balance between speed and detection distance is good. The speed is not unbearably slow but is not too fast that the robot has to massively cut corners to follow the line.

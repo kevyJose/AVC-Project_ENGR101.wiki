@@ -34,4 +34,9 @@ My plan is...we could split the tasks and then work in pairs, so...
 - Christian and Kevin: will do the user interface / following red wall 
 - Daniel and Lee: will do keeping robot at centre / refinement / testing
 
-
+**13/06 -Christian: Discovered a potential issue with robot approaching intersection** <br />
+- Discovered that robot will return to start position if the robot reaches an intersection where you can go left or forward.
+- Came up with a solution to the intersection, by having the robot store an array white pixels of a column, not a row.
+- If the column has white pixels it would know it can turn left, but will also see if it can go forward, thus deciding to go left or forward. 
+- It is recommended forcing it to stay forward in such a circumstance so that the robot always turns right and eventually reach the end of the maze.
+- Will bring this up in the next meeting so we can add this to the code, even though the maze will remain the same it would be nice to have rigid fail-safe program. 

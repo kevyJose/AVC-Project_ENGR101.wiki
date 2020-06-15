@@ -78,3 +78,5 @@ Speed and Detection distance
 We discussed how we could follow the red wall effectively. Possible route options for the robot. Possible issues to consider...when the path becomes too broad, it'll be harder to detect red walls because too wide for the camera frame. Possible solution: do a forced right-turn whenever red wall detected only in front (eventually robot reaches end).
 
 Decided to split the camera frame into 3 regions: LEFT, RIGHT, FRONT. Helps to determine WHEN and HOW to turn the robot. Use 1s to represent red pixels / use 0s to represent non-red pixels. When...we detect 1s on one side and 0s on other side of frame...we know that we should turn soon!
+
+DECIDED TO SET UP THE CAMERA WITH THREE DETECTION REGIONS...SO WE CAN DEAL WITH THE DEAD-END AND OTHER ISSUES, NEAR END OF THE COURSE!

@@ -41,6 +41,8 @@ My plan is...we could split the tasks and then work in pairs, so...
 - It is recommended forcing it to stay forward in such a circumstance so that the robot always turns right and eventually reach the end of the maze.
 - Will bring this up in the next meeting so we can add this to the code, even though the maze will remain the same it would be nice to have rigid fail-safe program. 
 
+---------------------------------------------------------------------------------------------------------------------
+
 **15/06 -Lee: Write up on testing I did for the robot on core and completion maps** <br />
 I tested three different things.
 1) Speed of the robot
@@ -70,3 +72,5 @@ Points
 Speed and Detection distance
 - These two variables are very closely linked because if you increase the speed then the point of detection needs to be further from the robot for it to still work and vise versa the slower the robot goes the closer the point of detection can be.
 - I think at the moment the balance between speed and detection distance is good. The speed is not unbearably slow but is not too fast that the robot has to massively cut corners to follow the line.
+
+---------------------------------------------------------------------------------------------------------------------

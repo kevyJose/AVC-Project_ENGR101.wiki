@@ -79,4 +79,15 @@ We discussed how we could follow the red wall effectively. Possible route option
 
 Decided to split the camera frame into 3 regions: LEFT, RIGHT, FRONT. Helps to determine WHEN and HOW to turn the robot. Use 1s to represent red pixels / use 0s to represent non-red pixels. When...we detect 1s on one side and 0s on other side of frame...we know that we should turn soon!
 
-DECIDED TO SET UP THE CAMERA WITH THREE DETECTION REGIONS...SO WE CAN DEAL WITH THE DEAD-END AND OTHER ISSUES, NEAR END OF THE COURSE!
+DECIDED TO SET UP THE CAMERA WITH THREE DETECTION REGIONS...SO WE CAN DEAL WITH THE DEAD-END AND OTHER ISSUES, NEAR END OF THE COURSE!  
+
+**15/06 -Daniel: Core + Completion refinement: Intersection pathway selection changes**      
+Created a pull request with a new method that addresses the intersection issues as noted on 13/06 (Discovered a potential issue with robot approaching intersection)  
+
+Will make the robot try the rightmost pathway option - prioritizing the right or straight path of an intersection it approaches dependent on what is present allowing for each path to be checked in turn until correct one is chosen.  
+Does this by creating small regions it is checking around the current line being followed that will find white pixels and determine if there are multiple path options to take. If there is a right option it will take it first, if a straight and left it will take the straight, otherwise it will take the left option. This method allows every fork to be checked increasing the change the robot will follow the maze correctly.  
+
+This visual representation shows the scanning regions relative to the normal bot scanning.  
+![](https://cdn.discordapp.com/attachments/558053243884797975/721953362081218580/Capture.PNG)
+
+

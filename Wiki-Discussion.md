@@ -89,5 +89,11 @@ Does this by creating small regions it is checking around the current line being
 
 This visual representation shows the scanning regions relative to the normal bot scanning.  
 ![](https://cdn.discordapp.com/attachments/558053243884797975/721953362081218580/Capture.PNG)
+----------------------------------------------------------------------------------------------------------------------
+
+**16/06 -Kevin: Wall detection issues for CHALLENGE**<br />
+We had the foundation of the system for CHALLENGE set up. The three regions were set up: left, right, top. Booleans and statements were set up to determine when to turn and how to turn the robot. We faced issues in the testing though….the robot wasn't stopping when expected...wasn't turning as expected.<br />
+We did lots of troubleshooting and ideas to fix the issues for the robot's turning and the detection of the red wall at different stages of the course. Robot's side detection is still not working properly: the right and left walls aren't being detected propery. We are considering a complete re-structure of the CHALLENGE code. Let's think about this!
+
 
 

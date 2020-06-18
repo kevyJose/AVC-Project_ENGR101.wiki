@@ -98,5 +98,7 @@ We did lots of troubleshooting and ideas to fix the issues for the robot's turni
 **18/06 -Kevin: CHALLENGE restructure**<br />
 Decision made to restructure the CHALLENGE to Arthur's suggested method. Development has been made to redo the CHALLENGE code. In progress...
 
-
+**18/06-Christian: CHALLENGE partly complete**<br />
+Recoded the entire challenge. Robot now follows left wall parrallel to the middle of the screen and turns right smoothly when it reaches the front wall, by measuring how far away the robot is from the wall. Check out the comments for more details. I handed it over to Daniel and Lee to handle the turning left when there is no left wall and u-turn function etc.
+Note that some of fixes are not this patch (Struwichri-patch-03) and the main method is tooooooo big but we can just polish that tomorrow ;)...
 

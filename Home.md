@@ -13,8 +13,4 @@ Challenge Code Tasks:
 * Although it's following one wall...keep robot at centre of corridor
 * Being aware that corridor changes width at certain point - maintain robot at centre of corridor (or at least away from the walls)
 
--function to make 90deg turns
--rectangular regions for detecting red pix - top/left/right
--NEED TO DEAL WITH DEAD-ENDS AND THE BIG/WIDE SPACE AT END OF COURSE 
-
-**(FEEL FREE TO ADD/UPDATE THE LIST OF TASKS ABOVE)
+PENDING: add the U-turn functions to deal with rest of course

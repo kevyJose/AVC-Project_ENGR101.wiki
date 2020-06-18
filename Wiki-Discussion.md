@@ -95,5 +95,8 @@ This visual representation shows the scanning regions relative to the normal bot
 We had the foundation of the system for CHALLENGE set up. The three regions were set up: left, right, top. Booleans and statements were set up to determine when to turn and how to turn the robot. We faced issues in the testing though….the robot wasn't stopping when expected...wasn't turning as expected.<br />
 We did lots of troubleshooting and ideas to fix the issues for the robot's turning and the detection of the red wall at different stages of the course. Robot's side detection is still not working properly: the right and left walls aren't being detected propery. **We are considering a complete re-structure of the CHALLENGE code. Let's think about this!**
 
+**18/06 -Kevin: CHALLENGE restructure**<br />
+Decision made to restructure the CHALLENGE to Arthur's suggested method. Development has been made to redo the CHALLENGE code. In progress...
+
 
 

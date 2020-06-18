@@ -89,7 +89,9 @@ Does this by creating small regions it is checking around the current line being
 
 This visual representation shows the scanning regions relative to the normal bot scanning.  
 ![](https://cdn.discordapp.com/attachments/558053243884797975/721953362081218580/Capture.PNG)
-----------------------------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------------------------
+
 
 **16/06 -Kevin: Wall detection issues for CHALLENGE**<br />
 We had the foundation of the system for CHALLENGE set up. The three regions were set up: left, right, top. Booleans and statements were set up to determine when to turn and how to turn the robot. We faced issues in the testing though….the robot wasn't stopping when expected...wasn't turning as expected.<br />

@@ -96,7 +96,7 @@ We had the foundation of the system for CHALLENGE set up. The three regions were
 We did lots of troubleshooting and ideas to fix the issues for the robot's turning and the detection of the red wall at different stages of the course. Robot's side detection is still not working properly: the right and left walls aren't being detected propery. **We are considering a complete re-structure of the CHALLENGE code. Let's think about this!**
 
 **18/06 -Kevin: CHALLENGE restructure**<br />
-Decision made to restructure the CHALLENGE to Arthur's suggested method. Development has been made to redo the CHALLENGE code. In progress...
+Decision made to restructure the CHALLENGE to Arthur's suggested method. Development has been made to redo the CHALLENGE code. In progress... We've got a more reliable system which maintains the robot parallel to the left-wall and centred.
 
 **18/06-Christian: CHALLENGE partly complete**<br />
 Recoded the entire challenge. Robot now follows left wall parrallel to the middle of the screen and turns right smoothly when it reaches the front wall, by measuring how far away the robot is from the wall. Check out the comments for more details. I handed it over to Daniel and Lee to handle the turning left when there is no left wall and u-turn function etc.
